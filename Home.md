@@ -1,1 +1,4 @@
-Welcome to the blinkstick-python wiki!
+# Code Examples
+
+* [[Example: information about BlinkStick]]
+* [[Example: Find by Serial Number]]
