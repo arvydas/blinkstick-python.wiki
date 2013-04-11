@@ -7,3 +7,4 @@ Welcome to Wiki for BlinkStick Python module.
 * [[Example: Turn BlinkStick off]]
 * [[Example: Set random color]]
 * [[Example: Access infoblocks]]
+* [[Example: Display CPU usage]]
