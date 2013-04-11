@@ -4,3 +4,4 @@ Welcome to Wiki for BlinkStick Python module.
 
 * [[Example: information about BlinkStick]]
 * [[Example: Find by Serial Number]]
+* [[Example: Turn BlinkStick off]]
