@@ -6,3 +6,4 @@ Welcome to Wiki for BlinkStick Python module.
 * [[Example: Find by Serial Number]]
 * [[Example: Turn BlinkStick off]]
 * [[Example: Set random color]]
+* [[Example: Access infoblocks]]
