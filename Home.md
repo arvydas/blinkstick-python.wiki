@@ -1,3 +1,5 @@
+Welcome to Wiki for BlinkStick Python module.
+
 # Code Examples
 
 * [[Example: information about BlinkStick]]
