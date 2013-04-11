@@ -1,4 +1,4 @@
-Welcome to Wiki for BlinkStick Python module.
+Welcome to the Wiki for BlinkStick Python module.
 
 # Code Examples
 
@@ -8,3 +8,4 @@ Welcome to Wiki for BlinkStick Python module.
 * [[Example: Set random color]]
 * [[Example: Access infoblocks]]
 * [[Example: Display CPU usage]]
+* [[Example: Control Remotely]]
