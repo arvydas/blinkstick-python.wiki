@@ -9,3 +9,4 @@ Welcome to the Wiki for BlinkStick Python module.
 * [[Example: Access infoblocks]]
 * [[Example: Display CPU usage]]
 * [[Example: Control Remotely]]
+* [[Example: MQTT]]
