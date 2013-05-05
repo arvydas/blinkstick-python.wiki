@@ -13,5 +13,5 @@ Welcome to the Wiki for BlinkStick Python module.
 
 # Development
 
-[[Development environment configuration]]
-[[Generate Documentation]]
+* [[Development environment configuration]]
+* [[Generate Documentation]]
