@@ -10,3 +10,7 @@ Welcome to the Wiki for BlinkStick Python module.
 * [[Example: Display CPU usage]]
 * [[Example: Control Remotely]]
 * [[Example: MQTT]]
+
+# Development
+
+[[Development environment configuration]]
