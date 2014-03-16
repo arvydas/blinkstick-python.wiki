@@ -16,3 +16,4 @@ Welcome to the Wiki for BlinkStick Python module.
 
 * [[Development environment configuration]]
 * [[Generate Documentation]]
+* [[Failure to install psutil on Mavericks]]
