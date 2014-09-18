@@ -1,4 +1,4 @@
-You will need [Adafruit NeoPixel ring](http://www.adafruit.com/products/1463) for this example.
+You will need an [Adafruit NeoPixel ring](http://www.adafruit.com/products/1463) for this example.
 
 ```python
 from datetime import datetime
