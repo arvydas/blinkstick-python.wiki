@@ -14,6 +14,7 @@ Welcome to the Wiki for BlinkStick Python module.
 
 # Code Examples for BlinkStick Pro
 
+* [[BlinkStick Pro: Set Mode]]
 * [[BlinkStick Pro: Change Color of a Single LED]]
 
 # Development
