@@ -10,7 +10,9 @@ bstick.set_color(channel=0, index=12, name="red")
 ```
 
 * *channel* - the pin on which LEDs are connected 
-* * 0 - R pin on BlinkStick Pro board
-* * 1 - G pin on BlinkStick Pro board
-* * 2 - B pin on BlinkStick Pro board
 * *index* - the index of the LED
+
+Channels are:
+* 0 - R pin on BlinkStick Pro board
+* 1 - G pin on BlinkStick Pro board
+* 2 - B pin on BlinkStick Pro board
