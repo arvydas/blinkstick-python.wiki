@@ -16,6 +16,7 @@ Welcome to the Wiki for BlinkStick Python module.
 
 * [[BlinkStick Pro: Set Mode]]
 * [[BlinkStick Pro: Change Color of a Single LED]]
+* [[BlinkStick Pro: Run single pixel on all LEDs connected to a channel]]
 
 # Development
 
