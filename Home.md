@@ -2,7 +2,7 @@ Welcome to the Wiki for BlinkStick Python module.
 
 # Code Examples
 
-* [[Example: information about BlinkStick]]
+* [[Example: Information about BlinkStick]]
 * [[Example: Find by Serial Number]]
 * [[Example: Turn BlinkStick off]]
 * [[Example: Set random color]]
@@ -11,6 +11,10 @@ Welcome to the Wiki for BlinkStick Python module.
 * [[Example: Control Remotely]]
 * [[Example: MQTT]]
 * [[Example: Check Gmail]]
+
+# Code Examples for BlinkStick Pro
+
+* [[BlinkStick Pro: Change Color of a Single LED]]
 
 # Development
 
