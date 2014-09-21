@@ -1,5 +1,12 @@
 This example shows how to connect to BlinkStick.com and link it with a registered device on your account. 
 
+Requires additional packages which can be installed with the following command line:
+
+```bash
+pip install websocket
+pip install json
+```
+
 ```python
 import websocket
 import json
