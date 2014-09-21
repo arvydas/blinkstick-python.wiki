@@ -1,5 +1,11 @@
 This example shows how to display CPU usage with BlinkStick. Green = 0%, Amber = 50%, Red = 100%.
 
+This tutorial requires psutil. Install it via:
+
+```bash
+pip install psutil
+```
+
 ```python
 from blinkstick import blinkstick
 import psutil
