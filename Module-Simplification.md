@@ -2,7 +2,11 @@ Starting with version 1.1 module will be simplified to require as little depende
 
 ### Removed numpy dependency
 
-There are no changes to the API regarding this.
+There are no changes to the API regarding this as the module was used only internally.
+
+### Removed colour dependency
+
+There are no changes to the API regarding this as the module was used only internally.
 
 ### Removed CPU usage from command line tool
 
