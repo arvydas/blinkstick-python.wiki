@@ -13,3 +13,13 @@ blinkstick --cpu-usage
 ```
 
 Please use the tutorial on how to install the required dependencies and setup a script to achieve the same result [[Example: Display CPU usage]]
+
+### Removed connection to BlinkStick.com from command line tool
+
+The command is no longer available:
+
+```bash
+blinkstick --connect=ACCESS_CODE
+```
+
+Please use the tutorial on how to install the required dependencies and setup a script to achieve the same result [[Example: Control Remotely]]
