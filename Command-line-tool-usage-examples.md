@@ -17,9 +17,9 @@ Pulse green color three times
 Morph to red, green and blue
 
 ```
-blinkstick --set-color red --morph
-blinkstick --set-color gree --morph
-blinkstick --set-color blue --morph
+blinkstick --morph red
+blinkstick --morph green
+blinkstick --morph blue
 ```
 
 Connect to blinkstick.com and CPU usage command line options are no longer available. Please read this
