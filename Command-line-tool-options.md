@@ -3,7 +3,7 @@
 ```
 
 ```
-linkStick control script 1.1.3
+BlinkStick control script 1.1.3
 (c) Agile Innovative Ltd 2013-2014
 
 Usage: blinkstick [options] [color]
