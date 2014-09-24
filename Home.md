@@ -2,6 +2,13 @@ Welcome to the Wiki for BlinkStick Python module.
 
 Read important notice about [[module simplification]].
 
+# Command line tool
+
+BlinkStick Python module comes with command line tool which is automatically installed to Linux and OSX platforms. Please read the following section for more details:
+
+* [[Command line tool options]]
+* [[Command line tool usage examples]]
+
 # Code Examples
 
 * [[Example: Information about BlinkStick]]
