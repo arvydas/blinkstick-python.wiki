@@ -3,16 +3,16 @@
 ```
 
 ```
-BlinkStick control script 1.1.2
+linkStick control script 1.1.3
 (c) Agile Innovative Ltd 2013-2014
 
 Usage: blinkstick [options] [color]
 
 Options:
   -h, --help            show this help message and exit
-  -i, --info            display BlinkStick info
+  -i, --info            Display BlinkStick info
   -s SERIAL, --serial=SERIAL
-                        select device by serial number. If unspecified, action
+                        Select device by serial number. If unspecified, action
                         will be performed on all BlinkSticks.
   -v, --verbose         Display debug output
 
@@ -23,14 +23,14 @@ Options:
     --index=INDEX       Select index. Applies only to BlinkStick Pro.
     --brightness=LIMIT  Limit the brightness of the color 0..100
     --limit=LIMIT       Alias to --brightness option
-    --set-color=COLOR   set the color for the device. This can also be the
+    --set-color=COLOR   Set the color for the device. This can also be the
                         last argument for the script. The value can either be
                         a named color, hex value, 'random' or 'off'.
                         CSS color names are defined
                         http://www.w3.org/TR/css3-color/ e.g. red, green,
                         blue. Specify color using hexadecimal color value e.g.
                         'FF3366'
-    --inverse           control BlinkSticks in inverse mode
+    --inverse           Control BlinkSticks in inverse mode
 
   Control animations:
     These options will blink, morph or pulse selected color.
@@ -52,12 +52,14 @@ Options:
   Device data and behaviour:
     These options will change device mode and data stored internally.
 
-    --set-mode=MODE     Set mode for BlinkStick Pro. 0 - default, 1 - inverse,
-                        2 - ws2812
+    --set-mode=MODE     Set mode for BlinkStick Pro:
+                            0 - default
+                            1 - inverse
+                            2 - ws2812
     --set-infoblock1=INFOBLOCK1
-                        set the first info block for the device.
+                        Set the first info block for the device.
     --set-infoblock2=INFOBLOCK2
-                        set the second info block for the device.
+                        Set the second info block for the device.
 
   Advanced options:
     --add-udev-rule     Add udev rule to access BlinkSticks without root
