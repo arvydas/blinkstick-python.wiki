@@ -2,6 +2,10 @@ Set random color for all BlinkSticks:
 
 `blinkstick random`
 
+Set color with hex code:
+
+`blinkstick 11ab45`
+
 Set blue color for the BlinkStick with serial number BS000001-1.0:
 
 `blinkstick --serial BS000001-1.0 blue`
