@@ -28,6 +28,10 @@ BlinkStick Python module comes with command line tool which is automatically ins
 * [[BlinkStick Pro: Run single pixel on all LEDs connected to a channel]]
 * [[BlinkStick Pro: Display analogue clock on 16 LED ring]]
 
+# Known Issues
+
+* [[NotImplementedError is_kernel_driver_active on some Linux systems]]
+
 # Development
 
 * [[Development environment configuration]]
