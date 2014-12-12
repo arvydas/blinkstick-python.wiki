@@ -65,7 +65,7 @@ def on_message(ws, message):
             print "Received color: " + m[0]["data"]["color"]
 
             (r, g, b) = HTMLColorToRGB(m[0]["data"]["color"])
-            bstick.set_color(r, g, b)
+            bstick.set_color(red=r, green=g, blue=b)
         elif 'status' in m[0]["data"] and m[0]["data"]['status'] == "off":
             print "Turn off"
             bstick.turn_off()
