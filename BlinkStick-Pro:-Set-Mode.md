@@ -5,7 +5,7 @@ from blinkstick import blinkstick
 #Find the first BlinkStick
 bstick = blinkstick.find_first()
 
-#Set the color red on the 12th LED of R channel
+#Use R, G and B channels to control single RGB LED
 bstick.set_mode(0)
 ```
 
