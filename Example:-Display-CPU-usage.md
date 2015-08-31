@@ -23,5 +23,5 @@ else:
         cpu = psutil.cpu_percent(interval=1)
         intensity = int(255 * cpu / 100)
 
-        bstick.set_color(intensity, 255 - intensity, 0)
+        bstick.set_color(red=intensity, green=255 - intensity, blue=0)
 ```
