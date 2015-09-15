@@ -3,7 +3,7 @@ This example shows how to connect to BlinkStick.com and link it with a registere
 Requires additional packages which can be installed with the following command line:
 
 ```bash
-pip install websocket
+pip install websocket-client
 pip install json
 ```
 
