@@ -20,6 +20,7 @@ BlinkStick Python module comes with command line tool which is automatically ins
 * [[Example: Control Remotely]]
 * [[Example: MQTT]]
 * [[Example: Check Gmail]]
+* [[Example: Display Internet connectivity status]]
 
 # Code Examples for BlinkStick Pro
 
