@@ -32,6 +32,7 @@ BlinkStick Python module comes with command line tool which is automatically ins
 # Known Issues
 
 * [[NotImplementedError is_kernel_driver_active on some Linux systems]]
+* [[locale.Error: unsupported locale setting when installing BlinkStick Package]]
 
 # Development
 
