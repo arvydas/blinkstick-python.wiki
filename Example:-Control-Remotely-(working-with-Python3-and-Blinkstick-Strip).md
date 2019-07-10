@@ -26,7 +26,7 @@ def HTMLColorToRGB(colorstring):
     colorstring = colorstring.strip()
     if colorstring[0] == '#': colorstring = colorstring[1:]
     if len(colorstring) != 6:
-        raise ValueError, "input #%s is not in #RRGGBB format" % colorstring
+        raise ValueError("input #%s is not in #RRGGBB format" % colorstring)
     r, g, b = colorstring[:2], colorstring[2:4], colorstring[4:]
     r, g, b = [int(n, 16) for n in (r, g, b)]
     return (r, g, b)
@@ -52,7 +52,7 @@ def on_message(ws, message):
     elif m[0]['channel'] == '/meta/handshake':
         client_id = m[0]['clientId']
 
-        print "Acquired clientId: " + client_id
+        print ("Acquired clientId: " + client_id)
 
         ws.send(json.dumps(
             {'channel': '/meta/subscribe',
@@ -62,19 +62,20 @@ def on_message(ws, message):
 
     elif m[0]['channel'] == '/devices/' + access_code:
         if 'color' in m[0]["data"]:
-            print "Received color: " + m[0]["data"]["color"]
+            print ("Received color: " + m[0]["data"]["color"])
 
             (r, g, b) = HTMLColorToRGB(m[0]["data"]["color"])
-            bstick.set_color(red=r, green=g, blue=b)
+            for x in range(0, 8):
+                bstick.set_color(channel=0, index=x, red=r, green=g, blue=b)
         elif 'status' in m[0]["data"] and m[0]["data"]['status'] == "off":
-            print "Turn off"
+            print ("Turn off")
             bstick.turn_off()
 
     elif m[0]['channel'] == '/meta/subscribe':
         if m[0]['successful']:
-            print "Subscribed to device. Waiting for color message..."
+            print ("Subscribed to device. Waiting for color message...")
         else:
-            print "Subscription to the device failed. Please check the access_code value in the file."
+            print ("Subscription to the device failed. Please check the access_code value in the file.")
 
     #Reconnect again and wait for further messages
     ws.send(json.dumps(
@@ -84,11 +85,11 @@ def on_message(ws, message):
 
 
 def on_error(ws, error):
-    print error
+    print (error)
 
 
 def on_close(ws):
-    print "### closed ###"
+    print ("### closed ###")
 
 
 def on_open(ws):
