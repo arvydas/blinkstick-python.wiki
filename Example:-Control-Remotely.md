@@ -4,7 +4,6 @@ Requires additional packages which can be installed with the following command l
 
 ```bash
 pip install websocket-client
-pip install json
 ```
 
 ```python
